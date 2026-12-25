@@ -1,0 +1,6 @@
+novagen_dataset.csv
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env
